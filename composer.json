@@ -1,0 +1,20 @@
+{
+    "name": "taskflow/test",
+    "version": "1.0.0",
+    "scripts": {
+        "start": [
+            "Composer\\Config::disableProcessTimeout",
+            "@php -S localhost:8000 -t public/"
+        ]
+    },
+    "require": {
+        "monolog/monolog": "^3.10",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Core\\": "src/Core/",
+            "Modules\\": "src/Modules/"
+        }
+    }
+}

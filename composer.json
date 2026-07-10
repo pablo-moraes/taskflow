@@ -2,7 +2,7 @@
     "name": "taskflow/test",
     "version": "1.0.0",
     "scripts": {
-        "start": [
+        "serve": [
             "Composer\\Config::disableProcessTimeout",
             "@php -S localhost:8000 -t public/"
         ]

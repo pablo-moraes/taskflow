@@ -11,6 +11,6 @@ $dotenv->load();
 
 require "../src/routes/web.php";
 
-Router::dispatch(
+echo Router::dispatch(
     parse_url($_SERVER["REQUEST_URI"], PHP_URL_PATH)
 );

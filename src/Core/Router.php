@@ -14,7 +14,7 @@ class Router
         $method = strtoupper($_SERVER['REQUEST_METHOD']);
 
         foreach (self::$routes as $route) {
-            if (!preg_match("#^{$route['path']}#", $path) || $route['method'] !== $method)
+            if (!preg_match("#^{$route['path']}#", $path) && $route['method'] !== $method)
                 continue;
             // var_dump($route['controller']);
             [$class, $method] = $route['controller'];

@@ -15,7 +15,7 @@ class SiteController
 
     public function index()
     {
-        echo $this->view->render("layout.welcome", [
+        return $this->view->render("layout.welcome", [
             "name" => "test",
             "message" => "sucozinho"
         ]);
